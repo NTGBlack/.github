@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | Front Mission 3 Remake | FM3R Battle Tweaks (BepInEx) | 🛠️ Cheat menu | 1.1.1 (Steam) | [Nexus Mods](https://www.nexusmods.com/frontmission3remake/mods/8) · [Details](https://github.com/NTGBlack/fm3r-battle-tweaks) |
 | Resident Evil HD Remaster | RE HD Remaster Cheat Menu (beta) | 🛠️ Cheat menu | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-cheat-menu/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) |
-| Resident Evil HD Remaster | RE HD Remaster แปลไทย (beta) | 🇹🇭 Thai translation | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-thai/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-thai) |
+| Resident Evil HD Remaster | RE HD Remaster แปลไทย 1.0 | 🇹🇭 Thai translation | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-thai/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-thai) |
 
 Every cheat menu: English · ไทย · 中文 · 日本語 · 한국어 · Thai translation mods (แปลไทย) translate the game itself
 
