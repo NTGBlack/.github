@@ -8,12 +8,13 @@
 
 ## 🎮 Mods
 
-| Game | Mod | Game version | Download |
-|---|---|---|---|
-| Front Mission 3 Remake | FM3R Battle Tweaks (BepInEx) | 1.1.1 (Steam) | [Nexus Mods](https://www.nexusmods.com/frontmission3remake/mods/8) · [Details](https://github.com/NTGBlack/fm3r-battle-tweaks) |
-| Resident Evil HD Remaster | RE HD Remaster Cheat Menu (beta) | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-cheat-menu/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) |
+| Game | Mod | Type | Game version | Download |
+|---|---|---|---|---|
+| Front Mission 3 Remake | FM3R Battle Tweaks (BepInEx) | 🛠️ Cheat menu | 1.1.1 (Steam) | [Nexus Mods](https://www.nexusmods.com/frontmission3remake/mods/8) · [Details](https://github.com/NTGBlack/fm3r-battle-tweaks) |
+| Resident Evil HD Remaster | RE HD Remaster Cheat Menu (beta) | 🛠️ Cheat menu | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-cheat-menu/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) |
+| Resident Evil HD Remaster | RE HD Remaster แปลไทย (beta) | 🇹🇭 Thai translation | bhd.exe 1.1.0 (Steam) | [Latest release](https://github.com/NTGBlack/re-hd-remaster-thai/releases/latest) · [Details](https://github.com/NTGBlack/re-hd-remaster-thai) |
 
-Every mod menu: English · ไทย · 中文 · 日本語 · 한국어
+Every cheat menu: English · ไทย · 中文 · 日本語 · 한국어 · Thai translation mods (แปลไทย) translate the game itself
 
 <p align="center">
   <a href="#english">English</a> ·
@@ -26,12 +27,12 @@ Every mod menu: English · ไทย · 中文 · 日本語 · 한국어
 ---
 
 ### English
-We are **NTGBlack**, a small team making free in-game mods (cheat menus that run inside the game) for single-player games.
+We are **NTGBlack**, a small team making free in-game mods for single-player games: cheat menus that run inside the game, and Thai translation mods.
 Each game has its own repository with a README and releases. Download only from these pages, our [website](https://ntgblack.web.app), Nexus Mods or our [Discord](https://discord.gg/U4ZAwR6mfP), and check the SHA-256 listed in each release.
 Help, bug reports and requests → [Discord](https://discord.gg/U4ZAwR6mfP). Like our work? [Support the team](https://ntgblack.web.app/donate).
 
 ### ภาษาไทย
-เราคือ **NTGBlack** ทีมเล็ก ๆ ที่ทำ mod ในเกม (เมนูสูตรที่ทำงานอยู่ในเกม) ฟรีสำหรับเกมเล่นคนเดียว
+เราคือ **NTGBlack** ทีมเล็ก ๆ ที่ทำ mod ในเกมฟรีสำหรับเกมเล่นคนเดียว ทั้งเมนูสูตรที่ทำงานอยู่ในเกม และ mod แปลไทย
 แต่ละเกมมี repository ของตัวเอง มี README และไฟล์ release ดาวน์โหลดจากหน้านี้ [เว็บไซต์](https://ntgblack.web.app/?lang=th) Nexus Mods หรือ [Discord](https://discord.gg/U4ZAwR6mfP) ของเราเท่านั้น และตรวจค่า SHA-256 ในแต่ละ release
 ถามวิธีใช้ แจ้งบั๊ก หรือขอ mod → [Discord](https://discord.gg/U4ZAwR6mfP) · ชอบผลงานของเรา [สนับสนุนทีมได้ที่นี่](https://ntgblack.web.app/donate?lang=th)
 
